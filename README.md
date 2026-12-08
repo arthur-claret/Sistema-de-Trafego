@@ -24,13 +24,13 @@ O código foi desenvolvido em **14 dias** e a simulação roda diretamente no te
 ## Como executar
 
 ```bash
-gcc simulador.c -o simulador
+gcc Trafego.c -o simulador
 ./simulador
 ```
 
 ## Contexto acadêmico
 
-Este projeto foi um dos primeiros trabalhos avaliativos do curso, e teve boa repercussão junto ao professor pelo nível de empenho e organização do código em um prazo relativamente curto.
+Este projeto foi um dos primeiros trabalhos avaliativos do curso.
 
 ## Autor
 
